@@ -1,8 +1,6 @@
 # THE LAST CARAVAN
 
-[![make.fun](https://make.fun/badge/competition/best-space-exploration-game-20261204-1200)](https://make.fun/competitions/best-space-exploration-game-20261204-1200)
-[![make.fun](https://make.fun/badge/entry/the-last-caravan)](https://make.fun/competitions/best-space-exploration-game-20261204-1200)
-[![make.fun](https://make.fun/badge/valid/the-last-caravan)](https://make.fun/competitions/best-space-exploration-game-20261204-1200)
+[Best Space Exploration Game — make.fun bounty ($175 USDC)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
 
 Captain Sefira Kade leads the rover-convoy HALCYON across the white salt flats of planet ALKALI to the last oasis, VERDANT, before THE WHITEOUT buries the road — a make.fun entry for the Best Space Exploration Game bounty ($175 USDC).
 
